@@ -1,0 +1,2267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KP JEE CLASSES by Samir Khan – Free Study Platform</title>
+<meta name="description" content="Free Practice Question Papers, Notes & Online Test Series for Class 10, 11, 12 students. JEE preparation by Samir Khan, Patna.">
+
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6073976640813842" crossorigin="anonymous"></script>
+
+<style>
+  /* ===== RESET & BASE ===== */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Segoe UI', 'Noto Sans', Arial, sans-serif;
+    background: #f0f4ff;
+    color: #1a2340;
+    min-height: 100vh;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  /* ===== COLOR TOKENS ===== */
+  :root {
+    --blue: #1a56db;
+    --blue-dark: #1035a0;
+    --blue-light: #e8f0fe;
+    --orange: #f97316;
+    --orange-light: #fff4e8;
+    --white: #ffffff;
+    --bg: #f0f4ff;
+    --card: #ffffff;
+    --border: #d1d9f0;
+    --text: #1a2340;
+    --text2: #4a5568;
+    --text3: #718096;
+    --success: #16a34a;
+    --success-light: #dcfce7;
+    --danger: #dc2626;
+    --danger-light: #fee2e2;
+    --warning: #d97706;
+    --warning-light: #fef3c7;
+    --radius: 12px;
+    --shadow: 0 2px 12px rgba(26,86,219,0.08);
+    --shadow-md: 0 4px 24px rgba(26,86,219,0.12);
+  }
+
+  /* ===== HIDDEN ===== */
+  .hidden { display: none !important; }
+
+  /* ===== PAGES ===== */
+  .page { display: none; }
+  .page.active { display: block; }
+
+  /* ===== HEADER / NAV ===== */
+  header {
+    background: linear-gradient(135deg, #1035a0 0%, #1a56db 100%);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 16px rgba(16,53,160,0.3);
+  }
+  .header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    gap: 12px;
+  }
+  .logo-wrap { display: flex; flex-direction: column; gap: 0; }
+  .logo-main { font-size: 18px; font-weight: 800; letter-spacing: -0.3px; line-height: 1.2; }
+  .logo-tag { font-size: 10px; opacity: 0.85; letter-spacing: 0.5px; }
+  nav { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
+  nav button {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+    padding: 6px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: background 0.2s;
+    white-space: nowrap;
+  }
+  nav button:hover, nav button.active { background: rgba(255,255,255,0.25); }
+  .hamburger { display: none; background: none; border: none; color: white; font-size: 26px; cursor: pointer; padding: 4px; }
+
+  /* ===== MOBILE NAV ===== */
+  .mobile-nav {
+    display: none;
+    background: #1035a0;
+    padding: 12px 16px;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .mobile-nav.open { display: flex; }
+  .mobile-nav button {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    text-align: left;
+    font-weight: 500;
+  }
+  .mobile-nav button:hover { background: rgba(255,255,255,0.22); }
+
+  /* ===== MAIN CONTAINER ===== */
+  .main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px; }
+
+  /* ===== ADS BANNER ===== */
+  .ad-banner {
+    background: #fff;
+    border: 1.5px dashed #c7d3f0;
+    border-radius: var(--radius);
+    padding: 12px 16px;
+    text-align: center;
+    margin: 16px 0;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .ad-banner ins { display: block; width: 100%; }
+  .ad-placeholder-text { color: var(--text3); font-size: 12px; }
+
+  /* ===== HERO ===== */
+  .hero {
+    background: linear-gradient(135deg, #1035a0 0%, #1a56db 60%, #2563eb 100%);
+    color: white;
+    border-radius: 20px;
+    padding: 48px 32px 40px;
+    text-align: center;
+    margin-bottom: 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 180px; height: 180px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -30px; left: -30px;
+    width: 140px; height: 140px;
+    background: rgba(249,115,22,0.15);
+    border-radius: 50%;
+  }
+  .hero-badge {
+    background: rgba(249,115,22,0.2);
+    border: 1px solid rgba(249,115,22,0.4);
+    color: #fed7aa;
+    padding: 4px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 16px;
+    letter-spacing: 0.5px;
+  }
+  .hero h1 { font-size: clamp(22px, 5vw, 36px); font-weight: 800; line-height: 1.25; margin-bottom: 14px; }
+  .hero h1 span { color: #fbbf24; }
+  .hero p { font-size: 16px; opacity: 0.9; max-width: 600px; margin: 0 auto 24px; }
+  .hero-free-badge {
+    background: rgba(22,163,74,0.2);
+    border: 1px solid rgba(22,163,74,0.4);
+    color: #86efac;
+    padding: 6px 20px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 28px;
+  }
+  .hero-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn-hero-primary {
+    background: #f97316;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.15s, box-shadow 0.15s;
+    box-shadow: 0 4px 16px rgba(249,115,22,0.4);
+  }
+  .btn-hero-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(249,115,22,0.5); }
+  .btn-hero-secondary {
+    background: rgba(255,255,255,0.15);
+    color: white;
+    border: 1.5px solid rgba(255,255,255,0.4);
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .btn-hero-secondary:hover { background: rgba(255,255,255,0.25); }
+  .btn-whatsapp {
+    background: #25D366;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.15s;
+    box-shadow: 0 4px 16px rgba(37,211,102,0.35);
+  }
+  .btn-whatsapp:hover { transform: translateY(-2px); }
+
+  /* ===== DAILY PLAN ===== */
+  .section-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--text);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-title .emoji { font-size: 24px; }
+  .section-sub { color: var(--text2); font-size: 14px; margin-bottom: 20px; }
+  .cards-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .plan-card {
+    background: white;
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px 20px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .plan-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+  .plan-num {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; font-weight: 800;
+    margin: 0 auto 12px;
+  }
+  .plan-num.blue { background: var(--blue-light); color: var(--blue); }
+  .plan-num.orange { background: var(--orange-light); color: var(--orange); }
+  .plan-num.green { background: var(--success-light); color: var(--success); }
+  .plan-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+  .plan-card p { font-size: 13px; color: var(--text2); }
+  .motivate { font-style: italic; color: var(--text3); font-size: 13px; margin-top: 6px; }
+
+  /* ===== SEARCH BAR ===== */
+  .search-wrap { position: relative; max-width: 500px; margin: 0 auto 32px; }
+  .search-wrap input {
+    width: 100%;
+    padding: 13px 16px 13px 44px;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    font-size: 15px;
+    background: white;
+    color: var(--text);
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .search-wrap input:focus { border-color: var(--blue); }
+  .search-icon { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); font-size: 20px; color: var(--text3); }
+
+  /* ===== COURSE CARDS ===== */
+  .course-card {
+    background: white;
+    border: 1.5px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+  }
+  .course-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+  .course-card-header {
+    padding: 28px 24px 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .course-icon {
+    width: 56px; height: 56px;
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px;
+    flex-shrink: 0;
+  }
+  .ci-10 { background: #eff6ff; }
+  .ci-11 { background: #fff7ed; }
+  .ci-12 { background: #f0fdf4; }
+  .course-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 6px; }
+  .course-card p { font-size: 13px; color: var(--text2); }
+  .course-price-row {
+    padding: 16px 24px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .price-tag { font-size: 22px; font-weight: 800; color: var(--success); }
+  .price-note { font-size: 12px; color: var(--text3); }
+  .btn-course {
+    background: var(--blue);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .btn-course:hover { background: var(--blue-dark); }
+
+  /* ===== CHAPTER SECTION ===== */
+  .back-btn {
+    background: none;
+    border: 1.5px solid var(--border);
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    color: var(--text);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    transition: background 0.2s;
+  }
+  .back-btn:hover { background: var(--blue-light); }
+  .chapter-list { display: flex; flex-direction: column; gap: 10px; }
+  .chapter-row {
+    background: white;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .chapter-row:hover { border-color: var(--blue); background: var(--blue-light); }
+  .ch-info h4 { font-size: 15px; font-weight: 600; }
+  .ch-info p { font-size: 12px; color: var(--text2); }
+  .ch-tag {
+    background: var(--blue-light);
+    color: var(--blue);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .btn-sm {
+    background: var(--blue);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .btn-sm:hover { background: var(--blue-dark); }
+
+  /* ===== TEST SECTION ===== */
+  .class-tabs { display: flex; gap: 8px; margin-bottom: 24px; flex-wrap: wrap; }
+  .class-tab {
+    background: white;
+    border: 1.5px solid var(--border);
+    color: var(--text);
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .class-tab.active, .class-tab:hover {
+    background: var(--blue);
+    color: white;
+    border-color: var(--blue);
+  }
+  .test-card {
+    background: white;
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .test-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-color: var(--blue); }
+  .test-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+  .test-card p { font-size: 13px; color: var(--text2); margin-bottom: 12px; }
+  .test-meta { display: flex; gap: 12px; font-size: 12px; color: var(--text3); flex-wrap: wrap; }
+  .test-meta span { display: flex; align-items: center; gap: 4px; }
+
+  /* ===== QUIZ UI ===== */
+  .quiz-wrap { max-width: 700px; margin: 0 auto; }
+  .quiz-header {
+    background: white;
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .quiz-title { font-size: 17px; font-weight: 700; }
+  .quiz-progress { font-size: 14px; color: var(--text2); }
+  .progress-bar {
+    height: 6px;
+    background: var(--border);
+    border-radius: 3px;
+    margin-top: 8px;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    background: var(--blue);
+    border-radius: 3px;
+    transition: width 0.3s;
+  }
+  .q-card {
+    background: white;
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 16px;
+  }
+  .q-num { font-size: 12px; color: var(--text3); font-weight: 600; margin-bottom: 8px; text-transform: uppercase; }
+  .q-text { font-size: 16px; font-weight: 600; margin-bottom: 20px; line-height: 1.6; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .option-btn {
+    background: var(--bg);
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .option-btn:hover { border-color: var(--blue); background: var(--blue-light); }
+  .option-btn.selected { border-color: var(--blue); background: var(--blue-light); color: var(--blue-dark); font-weight: 600; }
+  .option-btn.correct { border-color: var(--success); background: var(--success-light); color: #15803d; }
+  .option-btn.wrong { border-color: var(--danger); background: var(--danger-light); color: var(--danger); }
+  .option-letter {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    background: white;
+    border: 1.5px solid currentColor;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .quiz-nav { display: flex; gap: 12px; justify-content: flex-end; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--blue);
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .btn-primary:hover { background: var(--blue-dark); }
+  .btn-secondary {
+    background: white;
+    color: var(--text);
+    border: 1.5px solid var(--border);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .btn-secondary:hover { background: var(--bg); }
+
+  /* ===== RESULT ===== */
+  .result-card {
+    background: white;
+    border: 1.5px solid var(--border);
+    border-radius: 16px;
+    padding: 40px 32px;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  .result-score-circle {
+    width: 120px; height: 120px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1035a0, #1a56db);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+    box-shadow: 0 4px 20px rgba(26,86,219,0.35);
+  }
+  .result-pct { font-size: 32px; font-weight: 800; line-height: 1; }
+  .result-pct-label { font-size: 12px; opacity: 0.85; }
+  .result-title { font-size: 22px; font-weight: 800; margin-bottom: 8px; }
+  .result-subtitle { font-size: 14px; color: var(--text2); margin-bottom: 28px; }
+  .result-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 24px; }
+  .stat-box {
+    border-radius: 10px;
+    padding: 14px 10px;
+    text-align: center;
+  }
+  .stat-box.total { background: var(--blue-light); }
+  .stat-box.correct { background: var(--success-light); }
+  .stat-box.wrong { background: var(--danger-light); }
+  .stat-num { font-size: 26px; font-weight: 800; }
+  .stat-box.total .stat-num { color: var(--blue); }
+  .stat-box.correct .stat-num { color: var(--success); }
+  .stat-box.wrong .stat-num { color: var(--danger); }
+  .stat-label { font-size: 11px; font-weight: 600; margin-top: 2px; }
+  .stat-box.total .stat-label { color: var(--blue); }
+  .stat-box.correct .stat-label { color: var(--success); }
+  .stat-box.wrong .stat-label { color: var(--danger); }
+  .result-motivate {
+    background: var(--blue-light);
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 14px;
+    color: var(--blue-dark);
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+
+  /* ===== NOTES ===== */
+  .notes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+  .note-card {
+    background: white;
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .note-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+  .note-thumb {
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    font-weight: 700;
+  }
+  .note-body { padding: 14px 16px; }
+  .note-class-tag {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 6px;
+  }
+  .note-body h4 { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+  .note-body p { font-size: 12px; color: var(--text2); }
+  .note-footer {
+    padding: 10px 16px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--text3);
+  }
+  .note-viewer {
+    background: white;
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 28px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  .note-viewer h2 { font-size: 22px; font-weight: 800; margin-bottom: 8px; }
+  .note-content { line-height: 1.8; color: var(--text2); white-space: pre-wrap; }
+
+  /* ===== CONTACT ===== */
+  .contact-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .contact-card {
+    background: white;
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    padding: 28px;
+  }
+  .contact-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 16px; }
+  .contact-item { display: flex; gap: 14px; margin-bottom: 16px; align-items: flex-start; }
+  .contact-icon {
+    width: 40px; height: 40px;
+    border-radius: 10px;
+    background: var(--blue-light);
+    color: var(--blue);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .contact-item p { font-size: 14px; color: var(--text2); }
+  .contact-item strong { font-size: 14px; display: block; margin-bottom: 2px; }
+  .social-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+  .social-btn {
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    color: white;
+  }
+  .social-btn:hover { opacity: 0.85; }
+  .s-wa { background: #25D366; }
+  .s-yt { background: #FF0000; }
+  .s-tg { background: #0088cc; }
+  .s-ig { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+
+  /* ===== ADMIN PANEL ===== */
+  .admin-login {
+    max-width: 380px;
+    margin: 60px auto;
+    background: white;
+    border: 1.5px solid var(--border);
+    border-radius: 16px;
+    padding: 36px 28px;
+    text-align: center;
+  }
+  .admin-login h2 { font-size: 22px; font-weight: 800; margin-bottom: 6px; }
+  .admin-login p { font-size: 14px; color: var(--text2); margin-bottom: 24px; }
+  .form-group { margin-bottom: 16px; text-align: left; }
+  .form-group label { font-size: 13px; font-weight: 600; display: block; margin-bottom: 6px; }
+  .form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    color: var(--text);
+    background: white;
+    transition: border-color 0.2s;
+    font-family: inherit;
+  }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--blue); }
+  .form-group textarea { min-height: 80px; resize: vertical; }
+  .admin-tabs { display: flex; gap: 0; border-bottom: 2px solid var(--border); margin-bottom: 24px; overflow-x: auto; }
+  .admin-tab {
+    background: none;
+    border: none;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    color: var(--text2);
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    white-space: nowrap;
+    transition: color 0.2s;
+  }
+  .admin-tab.active { color: var(--blue); border-bottom-color: var(--blue); }
+  .admin-section { display: none; }
+  .admin-section.active { display: block; }
+  .admin-table { width: 100%; border-collapse: collapse; background: white; border-radius: 12px; overflow: hidden; border: 1.5px solid var(--border); }
+  .admin-table th { background: var(--blue-light); padding: 12px 16px; text-align: left; font-size: 13px; font-weight: 700; color: var(--blue-dark); }
+  .admin-table td { padding: 12px 16px; font-size: 13px; border-top: 1px solid var(--border); vertical-align: middle; }
+  .admin-table tr:hover td { background: #f8faff; }
+  .badge-class {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .bc-10 { background: #eff6ff; color: #1d4ed8; }
+  .bc-11 { background: #fff7ed; color: #c2410c; }
+  .bc-12 { background: #f0fdf4; color: #15803d; }
+  .btn-edit { background: var(--warning-light); color: var(--warning); border: 1px solid #fcd34d; padding: 5px 12px; border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer; }
+  .btn-del { background: var(--danger-light); color: var(--danger); border: 1px solid #fca5a5; padding: 5px 12px; border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer; margin-left: 6px; }
+  .toggle-active {
+    position: relative;
+    width: 40px; height: 22px;
+    background: #d1d5db;
+    border-radius: 11px;
+    cursor: pointer;
+    border: none;
+    transition: background 0.2s;
+    flex-shrink: 0;
+  }
+  .toggle-active.on { background: var(--success); }
+  .toggle-active::after {
+    content: '';
+    position: absolute;
+    top: 3px; left: 3px;
+    width: 16px; height: 16px;
+    background: white;
+    border-radius: 50%;
+    transition: transform 0.2s;
+  }
+  .toggle-active.on::after { transform: translateX(18px); }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .add-form {
+    background: white;
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+  }
+  .add-form h3 { font-size: 16px; font-weight: 700; margin-bottom: 16px; }
+  .btn-success {
+    background: var(--success);
+    color: white;
+    border: none;
+    padding: 11px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s;
+  }
+  .btn-success:hover { opacity: 0.9; }
+  .btn-danger {
+    background: var(--danger);
+    color: white;
+    border: none;
+    padding: 11px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    margin-left: 8px;
+  }
+  .price-row-admin { display: flex; align-items: center; gap: 16px; background: white; border: 1.5px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 10px; }
+  .price-row-admin label { font-weight: 600; font-size: 14px; min-width: 120px; }
+  .price-row-admin input { max-width: 120px; padding: 8px 12px; }
+  .price-row-admin span { font-size: 13px; color: var(--text2); }
+  .ads-code-admin textarea { font-family: monospace; font-size: 13px; min-height: 100px; }
+  .alert-box {
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    display: none;
+  }
+  .alert-box.show { display: block; }
+  .alert-success { background: var(--success-light); color: #15803d; border: 1px solid #86efac; }
+  .q-count-badge {
+    background: var(--blue-light);
+    color: var(--blue);
+    border-radius: 20px;
+    padding: 3px 10px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: #1035a0;
+    color: rgba(255,255,255,0.85);
+    text-align: center;
+    padding: 24px 16px;
+    font-size: 13px;
+    margin-top: 48px;
+  }
+  footer strong { color: white; }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 768px) {
+    nav { display: none; }
+    .hamburger { display: block; }
+    .hero { padding: 36px 20px 32px; }
+    .contact-wrap { grid-template-columns: 1fr; }
+    .result-stats { grid-template-columns: repeat(3, 1fr); }
+    .form-row { grid-template-columns: 1fr; }
+    .header-inner { height: 56px; }
+    .logo-main { font-size: 15px; }
+  }
+
+  /* ===== MISC ===== */
+  .section-block { margin-bottom: 40px; }
+  .divider { height: 1px; background: var(--border); margin: 32px 0; }
+  .tag { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; }
+  .tag-free { background: var(--success-light); color: var(--success); }
+  .tag-active { background: var(--success-light); color: var(--success); }
+  .tag-inactive { background: #f3f4f6; color: #6b7280; }
+  .options-mcq { display: flex; flex-direction: column; gap: 8px; }
+  .add-q-area { border: 1.5px dashed var(--border); border-radius: 10px; padding: 20px; margin-top: 12px; }
+  .q-list-item { background: var(--bg); border-radius: 8px; padding: 12px 14px; margin-bottom: 8px; display: flex; align-items: flex-start; gap: 12px; }
+  .q-list-num { background: var(--blue); color: white; width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; flex-shrink: 0; }
+  .q-list-text { font-size: 13px; }
+  .q-list-ans { font-size: 12px; color: var(--success); font-weight: 600; margin-top: 2px; }
+  .flex-between { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .page-heading { font-size: 26px; font-weight: 800; margin-bottom: 4px; }
+  .page-sub { color: var(--text2); font-size: 14px; margin-bottom: 24px; }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="header-inner">
+    <div class="logo-wrap" style="cursor:pointer" onclick="showPage('home')">
+      <div class="logo-main">📚 KP JEE CLASSES</div>
+      <div class="logo-tag">Study Smart, Practice Daily</div>
+    </div>
+    <nav>
+      <button onclick="showPage('home')" id="nav-home" class="active">🏠 Home</button>
+      <button onclick="showPage('courses')" id="nav-courses">📖 Courses</button>
+      <button onclick="showPage('tests')" id="nav-tests">✏️ Tests</button>
+      <button onclick="showPage('notes')" id="nav-notes">📝 Notes</button>
+      <button onclick="showPage('contact')" id="nav-contact">📞 Contact</button>
+      <button onclick="showPage('admin')" id="nav-admin" style="background:rgba(249,115,22,0.25);border-color:rgba(249,115,22,0.5)">⚙️ Admin</button>
+    </nav>
+    <button class="hamburger" onclick="toggleMobileNav()">☰</button>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <button onclick="showPage('home');toggleMobileNav()">🏠 Home</button>
+    <button onclick="showPage('courses');toggleMobileNav()">📖 Courses</button>
+    <button onclick="showPage('tests');toggleMobileNav()">✏️ Tests</button>
+    <button onclick="showPage('notes');toggleMobileNav()">📝 Notes</button>
+    <button onclick="showPage('contact');toggleMobileNav()">📞 Contact</button>
+    <button onclick="showPage('admin');toggleMobileNav()">⚙️ Admin Panel</button>
+  </div>
+</header>
+
+<!-- ============ HOME PAGE ============ -->
+<div id="page-home" class="page active">
+  <div class="main">
+
+    <!-- Top Ad -->
+    <div class="ad-banner" id="ad-home-top">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-6073976640813842"
+           data-ad-slot="2111676486"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+
+    <!-- Hero -->
+    <div class="hero">
+      <div class="hero-badge">🎯 Patna Bihar ka #1 Free Study Platform</div>
+      <h1>KP JEE CLASSES –<br><span>Free Practice & Test Series</span><br>for 10th, 11th, 12th</h1>
+      <p>Free notes, practice question papers, and online tests — by Samir Khan, Patna<br>
+      <em>मुफ्त नोट्स, प्रैक्टिस पेपर और ऑनलाइन टेस्ट – सभी students के लिए</em></p>
+      <div class="hero-free-badge">✅ No Login Required · 100% Free Access for All Students</div>
+      <div class="hero-btns">
+        <button class="btn-hero-primary" onclick="showPage('courses')">📖 Start Practice</button>
+        <button class="btn-hero-secondary" onclick="showPage('tests')">✏️ Give Test Now</button>
+        <button class="btn-whatsapp" onclick="openWhatsApp()">💬 WhatsApp Us</button>
+      </div>
+    </div>
+
+    <!-- Daily Plan -->
+    <div class="section-block">
+      <div class="section-title"><span class="emoji">📅</span> Daily Practice Plan</div>
+      <div class="section-sub">इन 3 steps को रोज़ follow करो – success ज़रूर मिलेगी।</div>
+      <div class="cards-3">
+        <div class="plan-card">
+          <div class="plan-num blue">1</div>
+          <h3>📝 Step 1: Read Notes</h3>
+          <p>Aaj ke chapter ke notes padho. Saare topics clearly samajho.</p>
+          <p class="motivate">💡 Understanding is the first step!</p>
+        </div>
+        <div class="plan-card">
+          <div class="plan-num orange">2</div>
+          <h3>📄 Step 2: Practice Questions</h3>
+          <p>Practice Question Paper solve karo. Jitna practice, utna strong!</p>
+          <p class="motivate">💪 Practice makes perfect!</p>
+        </div>
+        <div class="plan-card">
+          <div class="plan-num green">3</div>
+          <h3>✅ Step 3: Give Online Test</h3>
+          <p>Online Test do aur apna score check karo. Apni weakness identify karo.</p>
+          <p class="motivate">🏆 Test yourself daily!</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Middle Ad -->
+    <div class="ad-banner" id="ad-home-mid">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-6073976640813842"
+           data-ad-slot="2111676486"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="section-block">
+      <div class="section-title"><span class="emoji">🚀</span> Quick Access</div>
+      <div class="section-sub">Seedha apni class chunno aur padhai shuru karo!</div>
+      <div class="cards-3">
+        <div class="plan-card" onclick="openCourseDetail('10')" style="cursor:pointer;border-color:#bfdbfe">
+          <div style="font-size:40px;margin-bottom:10px">🔵</div>
+          <h3>Class 10th</h3>
+          <p>All Chapters · Practice Papers · Online Tests</p>
+          <p style="color:var(--success);font-weight:700;margin-top:8px">₹0 – Bilkul Free!</p>
+        </div>
+        <div class="plan-card" onclick="openCourseDetail('11')" style="cursor:pointer;border-color:#fed7aa">
+          <div style="font-size:40px;margin-bottom:10px">🟠</div>
+          <h3>Class 11th</h3>
+          <p>All Chapters · Practice Papers · Online Tests</p>
+          <p style="color:var(--success);font-weight:700;margin-top:8px">₹0 – Bilkul Free!</p>
+        </div>
+        <div class="plan-card" onclick="openCourseDetail('12')" style="cursor:pointer;border-color:#bbf7d0">
+          <div style="font-size:40px;margin-bottom:10px">🟢</div>
+          <h3>Class 12th + JEE</h3>
+          <p>All Chapters · Practice Papers · JEE Tests</p>
+          <p style="color:var(--success);font-weight:700;margin-top:8px">₹0 – Bilkul Free!</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Ad -->
+    <div class="ad-banner" id="ad-home-bottom">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-6073976640813842"
+           data-ad-slot="2111676486"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+
+  </div>
+</div>
+
+<!-- ============ COURSES PAGE ============ -->
+<div id="page-courses" class="page">
+  <div class="main">
+
+    <div class="ad-banner">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-6073976640813842"
+           data-ad-slot="2111676486"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+
+    <!-- Course list view -->
+    <div id="courses-list">
+      <div class="page-heading">📖 Courses & Practice Papers</div>
+      <div class="page-sub">Apni class chunno aur chapters ki practice shuru karo – 100% Free!</div>
+
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="courseSearch" placeholder="Search chapters, topics..." oninput="filterCourses(this.value)">
+      </div>
+
+      <div class="cards-3" id="coursesGrid">
+        <div class="course-card" onclick="openCourseDetail('10')">
+          <div class="course-card-header">
+            <div class="course-icon ci-10">📘</div>
+            <div>
+              <h3>Class 10 – All Chapter Practice</h3>
+              <p>Maths, Science, Hindi, English, Social Science – सभी chapters के practice question papers</p>
+              <div style="margin-top:8px"><span class="tag tag-free">✅ Free</span></div>
+            </div>
+          </div>
+          <div class="course-price-row">
+            <div>
+              <div class="price-tag" id="price-10">₹0</div>
+              <div class="price-note" id="price-note-10">Currently free – KP JEE Classes offer</div>
+            </div>
+            <button class="btn-course">Start →</button>
+          </div>
+        </div>
+
+        <div class="course-card" onclick="openCourseDetail('11')">
+          <div class="course-card-header">
+            <div class="course-icon ci-11">📙</div>
+            <div>
+              <h3>Class 11 – All Chapter Practice</h3>
+              <p>Physics, Chemistry, Maths, Biology – JEE foundation ke liye sare chapters</p>
+              <div style="margin-top:8px"><span class="tag tag-free">✅ Free</span></div>
+            </div>
+          </div>
+          <div class="course-price-row">
+            <div>
+              <div class="price-tag" id="price-11">₹0</div>
+              <div class="price-note" id="price-note-11">Currently free – KP JEE Classes offer</div>
+            </div>
+            <button class="btn-course">Start →</button>
+          </div>
+        </div>
+
+        <div class="course-card" onclick="openCourseDetail('12')">
+          <div class="course-card-header">
+            <div class="course-icon ci-12">📗</div>
+            <div>
+              <h3>Class 12 – All Chapter + JEE Practice</h3>
+              <p>Board + JEE exam ke liye Physics, Chemistry, Maths, Biology ke complete practice papers</p>
+              <div style="margin-top:8px"><span class="tag tag-free">✅ Free</span></div>
+            </div>
+          </div>
+          <div class="course-price-row">
+            <div>
+              <div class="price-tag" id="price-12">₹0</div>
+              <div class="price-note" id="price-note-12">Currently free – KP JEE Classes offer</div>
+            </div>
+            <button class="btn-course">Start →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chapter detail view -->
+    <div id="course-detail" class="hidden">
+      <button class="back-btn" onclick="closeCourseDetail()">← Back to Courses</button>
+      <div class="page-heading" id="detail-heading"></div>
+      <div class="page-sub" id="detail-sub"></div>
+      <p class="motivate" style="margin-bottom:16px">🌟 You can do it – keep practicing daily on KP JEE CLASSES!</p>
+      <div class="chapter-list" id="chapter-list"></div>
+    </div>
+
+    <div class="ad-banner" style="margin-top:24px">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-6073976640813842"
+           data-ad-slot="2111676486"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+  </div>
+</div>
+
+<!-- ============ TESTS PAGE ============ -->
+<div id="page-tests" class="page">
+  <div class="main">
+
+    <div class="ad-banner">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-6073976640813842"
+           data-ad-slot="2111676486"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+
+    <!-- Test list -->
+    <div id="test-list-view">
+      <div class="page-heading">✏️ Online Test Series</div>
+      <div class="page-sub">Apni class chunno, test do aur apna score dekho – instant result milega!</div>
+      <p class="motivate" style="margin-bottom:20px">🌟 You can do it – keep practicing daily!</p>
+
+      <div class="class-tabs">
+        <button class="class-tab active" onclick="filterTests('all',this)">🔘 All Tests</button>
+        <button class="class-tab" onclick="filterTests('10',this)">Class 10</button>
+        <button class="class-tab" onclick="filterTests('11',this)">Class 11</button>
+        <button class="class-tab" onclick="filterTests('12',this)">Class 12</button>
+      </div>
+
+      <div class="search-wrap" style="margin-bottom:20px">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Search tests by chapter or subject..." oninput="filterTestsSearch(this.value)">
+      </div>
+
+      <div class="cards-3" id="tests-grid" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))"></div>
+    </div>
+
+    <!-- Quiz view -->
+    <div id="quiz-view" class="hidden">
+      <button class="back-btn" onclick="closeQuiz()">← Back to Tests</button>
+      <div class="quiz-wrap">
+        <div class="quiz-header">
+          <div>
+            <div class="quiz-title" id="quiz-title"></div>
+            <div class="quiz-progress" id="quiz-progress">Question 1 of 10</div>
+            <div class="progress-bar"><div class="progress-fill" id="quiz-bar" style="width:10%"></div></div>
+          </div>
+          <div id="quiz-timer" style="font-size:18px;font-weight:800;color:var(--blue)"></div>
+        </div>
+        <div id="quiz-questions-area"></div>
+        <div class="quiz-nav">
+          <button class="btn-secondary" onclick="quizPrev()" id="btn-prev" style="display:none">← Prev</button>
+          <button class="btn-primary" onclick="quizNext()" id="btn-next">Next →</button>
+          <button class="btn-primary" onclick="submitQuiz()" id="btn-submit" style="display:none">Submit Test ✓</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Result view -->
+    <div id="result-view" class="hidden">
+      <div class="ad-banner">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-6073976640813842"
+             data-ad-slot="2111676486"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+      <div class="result-card">
+        <div class="result-score-circle">
+          <div class="result-pct" id="r-pct">0%</div>
+          <div class="result-pct-label">Score</div>
+        </div>
+        <div class="result-title" id="r-title">Test Completed!</div>
+        <div class="result-subtitle" id="r-sub"></div>
+        <div class="result-stats">
+          <div class="stat-box total">
+            <div class="stat-num" id="r-total">0</div>
+            <div class="stat-label">Total Questions</div>
+          </div>
+          <div class="stat-box correct">
+            <div class="stat-num" id="r-correct">0</div>
+            <div class="stat-label">Correct ✅</div>
+          </div>
+          <div class="stat-box wrong">
+            <div class="stat-num" id="r-wrong">0</div>
+            <div class="stat-label">Wrong ❌</div>
+          </div>
+        </div>
+        <div class="result-motivate">💪 Keep practicing daily on KP JEE CLASSES. Mehnat kabhi barbaad nahi hoti!</div>
+        <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+          <button class="btn-primary" onclick="closeQuiz()">Try Another Test</button>
+          <button class="btn-secondary" onclick="showReview()">Review Answers</button>
+        </div>
+      </div>
+      <div class="ad-banner" style="margin-top:20px">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-6073976640813842"
+             data-ad-slot="2111676486"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </div>
+
+    <!-- Review view -->
+    <div id="review-view" class="hidden">
+      <button class="back-btn" onclick="closeReview()">← Back to Result</button>
+      <div class="page-heading">Answer Review</div>
+      <div id="review-content"></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ============ NOTES PAGE ============ -->
+<div id="page-notes" class="page">
+  <div class="main">
+
+    <div class="ad-banner">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-6073976640813842"
+           data-ad-slot="2111676486"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+
+    <div id="notes-list-view">
+      <div class="page-heading">📝 Notes & Study Material</div>
+      <div class="page-sub">Daily uploaded notes – Samir Khan sir ke haath se likhe notes, bilkul free!</div>
+      <p class="motivate" style="margin-bottom:16px">🌟 You can do it – keep practicing daily!</p>
+
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px">
+        <button class="class-tab active" onclick="filterNotes('all',this)">🔘 All Notes</button>
+        <button class="class-tab" onclick="filterNotes('10',this)">Class 10</button>
+        <button class="class-tab" onclick="filterNotes('11',this)">Class 11</button>
+        <button class="class-tab" onclick="filterNotes('12',this)">Class 12</button>
+      </div>
+
+      <div class="search-wrap" style="margin-bottom:20px">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Search notes by chapter, subject, topic..." oninput="filterNotesSearch(this.value)">
+      </div>
+
+      <div class="notes-grid" id="notes-grid"></div>
+    </div>
+
+    <div id="note-viewer-view" class="hidden">
+      <button class="back-btn" onclick="closeNote()">← Back to Notes</button>
+      <div class="note-viewer">
+        <div id="note-viewer-class" class="note-class-tag" style="margin-bottom:8px"></div>
+        <h2 id="note-viewer-title"></h2>
+        <div style="font-size:13px;color:var(--text2);margin-bottom:6px" id="note-viewer-meta"></div>
+        <div style="height:1px;background:var(--border);margin:16px 0"></div>
+        <p class="motivate" style="margin-bottom:16px">🌟 You can do it – keep practicing daily!</p>
+        <div class="note-content" id="note-viewer-content"></div>
+        <div style="margin-top:24px;padding-top:16px;border-top:1px solid var(--border);text-align:center">
+          <span style="font-size:13px;color:var(--text3)">📌 Agar PDF download karna ho to Admin se contact karo on WhatsApp</span>
+          <br><button class="btn-whatsapp" style="margin-top:10px" onclick="openWhatsApp()">💬 WhatsApp Samir Khan Sir</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="ad-banner" style="margin-top:24px">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-6073976640813842"
+           data-ad-slot="2111676486"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+  </div>
+</div>
+
+<!-- ============ CONTACT PAGE ============ -->
+<div id="page-contact" class="page">
+  <div class="main">
+    <div class="page-heading">📞 Contact & About Us</div>
+    <div class="page-sub">KP JEE CLASSES – Samir Khan sir se directly contact karo</div>
+
+    <div class="contact-wrap">
+      <div class="contact-card">
+        <h3>🏫 About KP JEE CLASSES</h3>
+        <p style="font-size:14px;color:var(--text2);margin-bottom:20px;line-height:1.8">
+          KP JEE CLASSES, Patna Bihar ke students ke liye Samir Khan sir dwara chalaai jaane wali ek free online study platform hai. 
+          Hamara uddeshya hai ki har student – chahe garib ho ya ameer – best quality study material free mein paaye aur apne dream college mein admission le sake.
+          <br><br>
+          <strong>Class 10, 11 aur 12 ke liye free notes, practice question papers aur online test series available hai.</strong>
+        </p>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <strong>Coaching Address</strong>
+            <p>KP JEE CLASSES, Patna, Bihar – 800001<br><small>(Exact address WhatsApp par milega)</small></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">👨‍🏫</div>
+          <div>
+            <strong>Samir Khan Sir</strong>
+            <p>Founder & Head Teacher<br>10+ years teaching experience</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📱</div>
+          <div>
+            <strong>Phone / WhatsApp</strong>
+            <p>+91 XXXXX XXXXX<br><small>(Admin panel se update karo)</small></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <h3>📲 Connect With Us</h3>
+        <p style="font-size:14px;color:var(--text2);margin-bottom:20px">Hamare social media par join karo aur daily updates pao!</p>
+        <div class="social-row" style="margin-bottom:24px">
+          <button class="social-btn s-wa" onclick="openWhatsApp()">💬 WhatsApp</button>
+          <button class="social-btn s-yt" onclick="alert('YouTube link admin se update karo')">▶ YouTube</button>
+          <button class="social-btn s-tg" onclick="alert('Telegram link admin se update karo')">✈ Telegram</button>
+          <button class="social-btn s-ig" onclick="alert('Instagram link admin se update karo')">📷 Instagram</button>
+        </div>
+        <div style="background:var(--blue-light);border-radius:10px;padding:20px;text-align:center">
+          <div style="font-size:32px;margin-bottom:8px">💬</div>
+          <div style="font-weight:700;margin-bottom:4px">Direct WhatsApp karein</div>
+          <div style="font-size:13px;color:var(--text2);margin-bottom:12px">Questions, doubts, notes request – sab WhatsApp par!</div>
+          <button class="btn-whatsapp" onclick="openWhatsApp()">💬 WhatsApp Now</button>
+        </div>
+        <div style="margin-top:20px;background:var(--orange-light);border-radius:10px;padding:16px">
+          <div style="font-size:13px;font-weight:700;margin-bottom:6px;color:var(--orange)">📌 Coaching Hours</div>
+          <div style="font-size:13px;color:var(--text2)">
+            Monday – Saturday: 7:00 AM – 9:00 PM<br>
+            Sunday: 8:00 AM – 2:00 PM<br>
+            <strong>Online 24/7 – Website hamesha available hai!</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ ADMIN PAGE ============ -->
+<div id="page-admin" class="page">
+  <div class="main">
+
+    <!-- Login Screen -->
+    <div id="admin-login-screen">
+      <div class="admin-login">
+        <div style="font-size:48px;margin-bottom:8px">🔐</div>
+        <h2>Admin Panel</h2>
+        <p>KP JEE CLASSES – Owner Login Only<br>अपना password डालें</p>
+        <div class="form-group">
+          <label>Admin Password</label>
+          <input type="password" id="admin-pass-input" placeholder="Enter admin password" onkeydown="if(event.key==='Enter')checkAdminLogin()">
+        </div>
+        <div id="admin-login-err" style="color:var(--danger);font-size:13px;margin-bottom:12px;display:none">❌ Wrong password! Try again.</div>
+        <button class="btn-primary" style="width:100%" onclick="checkAdminLogin()">Login to Admin Panel</button>
+        <p style="font-size:12px;color:var(--text3);margin-top:12px">Default password: <strong>kpjee2024</strong></p>
+      </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="admin-dashboard" class="hidden">
+      <div class="flex-between">
+        <div>
+          <div class="page-heading">⚙️ Admin Panel</div>
+          <div class="page-sub">KP JEE CLASSES – Owner Control Panel</div>
+        </div>
+        <button class="btn-secondary" onclick="adminLogout()">🚪 Logout</button>
+      </div>
+
+      <div class="admin-tabs">
+        <button class="admin-tab active" onclick="showAdminTab('notes')">📝 Notes</button>
+        <button class="admin-tab" onclick="showAdminTab('tests')">✏️ Tests & Questions</button>
+        <button class="admin-tab" onclick="showAdminTab('pricing')">💰 Course Pricing</button>
+        <button class="admin-tab" onclick="showAdminTab('ads')">📢 Ads Settings</button>
+        <button class="admin-tab" onclick="showAdminTab('contact-settings')">📞 Contact Info</button>
+      </div>
+
+      <!-- NOTES ADMIN -->
+      <div class="admin-section active" id="admin-notes">
+        <div class="alert-box alert-success" id="notes-alert">✅ Note saved successfully!</div>
+        <div class="add-form">
+          <h3>➕ Add New Note</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Class</label>
+              <select id="n-class">
+                <option value="10">Class 10</option>
+                <option value="11">Class 11</option>
+                <option value="12">Class 12</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Subject</label>
+              <select id="n-subject">
+                <option>Mathematics</option><option>Physics</option><option>Chemistry</option>
+                <option>Biology</option><option>Science</option><option>Hindi</option>
+                <option>English</option><option>Social Science</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Chapter Name</label>
+              <input type="text" id="n-chapter" placeholder="e.g. Quadratic Equations">
+            </div>
+            <div class="form-group">
+              <label>Note Title</label>
+              <input type="text" id="n-title" placeholder="e.g. Complete Chapter Notes – Part 1">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Description (Short)</label>
+            <input type="text" id="n-desc" placeholder="e.g. All formulas and solved examples included">
+          </div>
+          <div class="form-group">
+            <label>Note Content (Text / Key Points)</label>
+            <textarea id="n-content" rows="6" placeholder="Yahan note ka content likho ya key points likho...&#10;&#10;Example:&#10;1. Formula: ax² + bx + c = 0&#10;2. Roots: x = (-b ± √(b²-4ac)) / 2a&#10;3. Discriminant: D = b² - 4ac"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Thumbnail Emoji / Icon</label>
+            <input type="text" id="n-thumb" placeholder="📘" style="max-width:80px;font-size:24px;text-align:center">
+          </div>
+          <button class="btn-success" onclick="addNote()">✅ Save Note</button>
+        </div>
+
+        <div class="page-heading" style="font-size:18px;margin-bottom:12px">All Notes (<span id="notes-count">0</span>)</div>
+        <div style="overflow-x:auto">
+          <table class="admin-table" id="notes-table">
+            <thead><tr><th>Class</th><th>Subject</th><th>Chapter</th><th>Title</th><th>Date</th><th>Actions</th></tr></thead>
+            <tbody id="notes-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- TESTS ADMIN -->
+      <div class="admin-section" id="admin-tests">
+        <div class="alert-box alert-success" id="tests-alert">✅ Saved successfully!</div>
+        <div class="add-form">
+          <h3>➕ Create New Test</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Class</label>
+              <select id="t-class">
+                <option value="10">Class 10</option>
+                <option value="11">Class 11</option>
+                <option value="12">Class 12</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Subject</label>
+              <select id="t-subject">
+                <option>Mathematics</option><option>Physics</option><option>Chemistry</option>
+                <option>Biology</option><option>Science</option><option>Hindi</option>
+                <option>English</option><option>Social Science</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Test Title</label>
+              <input type="text" id="t-title" placeholder="e.g. Quadratic Equations – Chapter Test">
+            </div>
+            <div class="form-group">
+              <label>Test Type</label>
+              <select id="t-type">
+                <option>Chapter-wise Test</option>
+                <option>Full Syllabus Test</option>
+                <option>JEE Practice Test</option>
+                <option>Board Practice Test</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn-success" onclick="createTest()">✅ Create Test</button>
+        </div>
+
+        <div class="page-heading" style="font-size:18px;margin-bottom:12px">All Tests (<span id="tests-count">0</span>)</div>
+        <div style="overflow-x:auto">
+          <table class="admin-table" id="tests-table">
+            <thead><tr><th>Class</th><th>Subject</th><th>Test Title</th><th>Type</th><th>Questions</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody id="tests-tbody"></tbody>
+          </table>
+        </div>
+
+        <!-- Add Question area -->
+        <div class="add-form" id="add-question-area" style="margin-top:20px;display:none">
+          <div class="flex-between">
+            <h3>➕ Add Questions to: <span id="aq-test-name" style="color:var(--blue)"></span></h3>
+            <button class="btn-secondary" onclick="document.getElementById('add-question-area').style.display='none'">Close</button>
+          </div>
+          <div class="form-group">
+            <label>Question Text</label>
+            <textarea id="aq-question" rows="3" placeholder="Question yahan likho..."></textarea>
+          </div>
+          <div class="form-row" style="grid-template-columns:1fr 1fr">
+            <div class="form-group"><label>Option A</label><input type="text" id="aq-a" placeholder="Option A"></div>
+            <div class="form-group"><label>Option B</label><input type="text" id="aq-b" placeholder="Option B"></div>
+          </div>
+          <div class="form-row" style="grid-template-columns:1fr 1fr">
+            <div class="form-group"><label>Option C</label><input type="text" id="aq-c" placeholder="Option C"></div>
+            <div class="form-group"><label>Option D</label><input type="text" id="aq-d" placeholder="Option D"></div>
+          </div>
+          <div class="form-group">
+            <label>Correct Answer</label>
+            <select id="aq-correct">
+              <option value="0">A</option><option value="1">B</option>
+              <option value="2">C</option><option value="3">D</option>
+            </select>
+          </div>
+          <button class="btn-success" onclick="addQuestion()">✅ Add Question</button>
+          <div style="margin-top:16px" id="aq-questions-list"></div>
+        </div>
+      </div>
+
+      <!-- PRICING ADMIN -->
+      <div class="admin-section" id="admin-pricing">
+        <div class="alert-box alert-success" id="pricing-alert">✅ Prices updated!</div>
+        <div class="page-heading" style="font-size:18px;margin-bottom:16px">💰 Course Pricing</div>
+
+        <div class="price-row-admin">
+          <label>📘 Class 10 Rate:</label>
+          <span>₹</span>
+          <input type="number" id="p-10" value="0" min="0" style="max-width:120px">
+          <span>Note:</span>
+          <input type="text" id="pn-10" value="Currently free – offer by KP JEE CLASSES" style="flex:1;max-width:none">
+        </div>
+        <div class="price-row-admin">
+          <label>📙 Class 11 Rate:</label>
+          <span>₹</span>
+          <input type="number" id="p-11" value="0" min="0" style="max-width:120px">
+          <span>Note:</span>
+          <input type="text" id="pn-11" value="Currently free – offer by KP JEE CLASSES" style="flex:1;max-width:none">
+        </div>
+        <div class="price-row-admin">
+          <label>📗 Class 12 Rate:</label>
+          <span>₹</span>
+          <input type="number" id="p-12" value="0" min="0" style="max-width:120px">
+          <span>Note:</span>
+          <input type="text" id="pn-12" value="Currently free – offer by KP JEE CLASSES" style="flex:1;max-width:none">
+        </div>
+        <button class="btn-success" style="margin-top:12px" onclick="savePricing()">💾 Save Prices</button>
+      </div>
+
+      <!-- ADS ADMIN -->
+      <div class="admin-section" id="admin-ads">
+        <div class="alert-box alert-success" id="ads-alert">✅ Ad code saved!</div>
+        <div class="page-heading" style="font-size:18px;margin-bottom:8px">📢 Google AdSense Settings</div>
+        <p style="font-size:13px;color:var(--text2);margin-bottom:16px">
+          Your AdSense ID: <strong>ca-pub-6073976640813842</strong><br>
+          Ad Slot ID: <strong>2111676486</strong><br>
+          Ads are already integrated in the website at all key positions.
+        </p>
+        <div class="add-form">
+          <h3>Custom Ad Code (Optional)</h3>
+          <div class="form-group ads-code-admin">
+            <label>Paste your AdSense ad unit code here (optional – already configured above):</label>
+            <textarea id="custom-ad-code" rows="5" placeholder="&lt;!-- Paste Google AdSense code here --&gt;&#10;&lt;ins class='adsbygoogle' ...&gt;&lt;/ins&gt;"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Apply to:</label>
+            <select id="ad-position">
+              <option>Home Page – Top</option>
+              <option>Home Page – Middle</option>
+              <option>Courses Page</option>
+              <option>Notes Page</option>
+              <option>Test Result Page</option>
+            </select>
+          </div>
+          <button class="btn-success" onclick="saveAdCode()">💾 Save Ad Code</button>
+        </div>
+        <div style="background:var(--blue-light);border-radius:10px;padding:16px;font-size:13px;color:var(--blue-dark)">
+          <strong>📌 Ad Placements Active on Website:</strong><br>
+          ✅ Home Page – Top Banner<br>
+          ✅ Home Page – Middle Banner<br>
+          ✅ Home Page – Bottom Banner<br>
+          ✅ Courses Page – Top & Bottom<br>
+          ✅ Notes Page – Top & Bottom<br>
+          ✅ Test Result Page – Above & Below Result<br>
+          ✅ Tests Page – Top Banner
+        </div>
+      </div>
+
+      <!-- CONTACT SETTINGS -->
+      <div class="admin-section" id="admin-contact-settings">
+        <div class="alert-box alert-success" id="contact-alert">✅ Contact info updated!</div>
+        <div class="add-form">
+          <h3>📞 Update Contact Information</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="text" id="ci-phone" placeholder="+91 XXXXX XXXXX">
+            </div>
+            <div class="form-group">
+              <label>WhatsApp Number (with country code)</label>
+              <input type="text" id="ci-wa" placeholder="919XXXXXXXXX" value="919999999999">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Coaching Address</label>
+            <textarea id="ci-address" rows="2" placeholder="KP JEE CLASSES, Patna, Bihar – 800001"></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>YouTube Channel URL</label>
+              <input type="text" id="ci-yt" placeholder="https://youtube.com/@kpjeeclasses">
+            </div>
+            <div class="form-group">
+              <label>Telegram Group URL</label>
+              <input type="text" id="ci-tg" placeholder="https://t.me/kpjeeclasses">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Instagram URL</label>
+              <input type="text" id="ci-ig" placeholder="https://instagram.com/kpjeeclasses">
+            </div>
+            <div class="form-group">
+              <label>Admin Password (Change)</label>
+              <input type="password" id="ci-newpass" placeholder="New password (leave blank to keep current)">
+            </div>
+          </div>
+          <button class="btn-success" onclick="saveContactInfo()">💾 Save All Settings</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <strong>📚 KP JEE CLASSES by Samir Khan</strong><br>
+  Patna, Bihar | Free Study Platform for Class 10, 11, 12<br>
+  Study Smart, Practice Daily 🎯<br>
+  <span style="font-size:11px;opacity:0.7">© 2024 KP JEE CLASSES. All rights reserved.</span>
+</footer>
+
+<!-- ============ JAVASCRIPT ============ -->
+<script>
+// ===== DATA STORE =====
+let appData = {
+  adminPassword: 'kpjee2024',
+  adminLoggedIn: false,
+  whatsappNumber: '919999999999',
+  notes: [
+    { id:1, cls:'10', subject:'Mathematics', chapter:'Quadratic Equations', title:'Quadratic Equations – Full Notes', desc:'Saare formulas, tricks aur solved examples ke saath', thumb:'📘', content:`QUADRATIC EQUATIONS – Class 10 Notes
+by Samir Khan Sir, KP JEE CLASSES, Patna
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 DEFINITION:
+Quadratic equation ek polynomial equation hoti hai jisme variable ki highest power 2 hoti hai.
+Standard Form: ax² + bx + c = 0  (jahan a ≠ 0)
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
+📐 QUADRATIC FORMULA:
+x = (-b ± √(b²-4ac)) / 2a
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
+🔑 DISCRIMINANT (D):
+D = b² - 4ac
+
+• D > 0 → Two distinct real roots
+• D = 0 → Two equal real roots  
+• D < 0 → No real roots (imaginary roots)
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 SUM & PRODUCT OF ROOTS:
+Agar roots α aur β hain toh:
+• Sum: α + β = -b/a
+• Product: α × β = c/a
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
+✏️ SOLVED EXAMPLE:
+Solve: x² - 5x + 6 = 0
+a=1, b=-5, c=6
+D = 25-24 = 1 > 0
+x = (5 ± 1)/2
+x = 3 or x = 2  ✓
+
+━━━━━━━━━━━━━━━━━━━━━━━
+💪 Keep practicing – You can do it!`, date:'Today' },
+    { id:2, cls:'11', subject:'Physics', chapter:'Laws of Motion', title:'Newton\'s Laws – Complete Notes', desc:'Teen laws, friction, applications aur numerical problems', thumb:'⚡', content:`NEWTON'S LAWS OF MOTION – Class 11 Notes
+by Samir Khan Sir, KP JEE CLASSES
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
+🔴 FIRST LAW (Law of Inertia):
+Koi bhi object apni rest ya uniform motion ki state tabtak change nahi karta jab tak bahar se koi force apply na ho.
+
+Example: Bus ke achanak rukne par passengers aage jhukte hain.
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
+🟡 SECOND LAW:
+F = ma
+Force = mass × acceleration
+Unit: Newton (N)
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
+🟢 THIRD LAW:
+"Every action has an equal and opposite reaction"
+Example: Rocket propulsion, swimming
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
+🔩 FRICTION:
+• Static Friction: μs × N
+• Kinetic Friction: μk × N
+(μk < μs always)
+
+━━━━━━━━━━━━━━━━━━━━━━━
+💪 JEE mein ye chapter bahut important hai!`, date:'Yesterday' },
+    { id:3, cls:'12', subject:'Chemistry', chapter:'Electrochemistry', title:'Electrochemistry – Key Concepts', desc:'Galvanic cells, Nernst equation, electrolysis', thumb:'🔋', content:`ELECTROCHEMISTRY – Class 12 Notes
+by Samir Khan Sir, KP JEE CLASSES
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
+⚡ GALVANIC CELL:
+Chemical energy → Electrical energy
+Example: Daniel Cell (Zn-Cu cell)
+
+Cell Notation: Zn | Zn²⁺ || Cu²⁺ | Cu
+EMF = E°cathode - E°anode
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
+📐 NERNST EQUATION:
+E = E° - (RT/nF) × ln Q
+At 25°C: E = E° - (0.0592/n) × log Q
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
+🔋 STANDARD ELECTRODE POTENTIALS:
+• Zn²⁺/Zn = -0.76 V
+• Cu²⁺/Cu = +0.34 V
+• SHE (H⁺/H₂) = 0.00 V
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
+⚗️ FARADAY'S LAWS:
+1st Law: m = ZIt
+2nd Law: m₁/m₂ = E₁/E₂
+
+━━━━━━━━━━━━━━━━━━━━━━━
+💪 Board + JEE dono mein zaroor aata hai!`, date:'2 days ago' }
+  ],
+  tests: [
+    {
+      id:1, cls:'10', subject:'Mathematics', title:'Quadratic Equations – Chapter Test', type:'Chapter-wise Test', active:true,
+      questions: [
+        { q:'x² - 5x + 6 = 0 ke roots kya hain?', opts:['2 aur 3','1 aur 6','−2 aur −3','4 aur 1'], ans:0 },
+        { q:'Quadratic equation ki standard form kya hai?', opts:['ax + b = 0','ax² + bx + c = 0','ax³ + b = 0','a/x + b = 0'], ans:1 },
+        { q:'Discriminant D = b²-4ac. Agar D < 0 toh:', opts:['Do real roots','Do equal roots','No real roots','Infinite roots'], ans:2 },
+        { q:'x² - 9 = 0 ke roots hain:', opts:['3 aur −3','9 aur −9','3 aur 3','No roots'], ans:0 },
+        { q:'Sum of roots = ?', opts:['b/a','-b/a','c/a','-c/a'], ans:1 },
+      ]
+    },
+    {
+      id:2, cls:'11', subject:'Physics', title:'Laws of Motion – Full Chapter Test', type:'Chapter-wise Test', active:true,
+      questions: [
+        { q:'Newton ka First Law kise kehte hain?', opts:['Law of Force','Law of Inertia','Law of Action','Law of Mass'], ans:1 },
+        { q:'F = ma mein F ki unit kya hai?', opts:['Joule','Watt','Newton','Pascal'], ans:2 },
+        { q:'Static friction aur Kinetic friction mein kaunsa bada hota hai?', opts:['Kinetic','Static','Dono equal','Depend karta hai'], ans:1 },
+        { q:'Ek object par net force zero hai. Object kya karega?', opts:['Accelerate karega','Decelerate karega','Rest ya uniform motion mein rahega','Stop ho jaega'], ans:2 },
+        { q:'Action-Reaction ka law kaun sa Newton ka law hai?', opts:['1st Law','2nd Law','3rd Law','4th Law'], ans:2 },
+      ]
+    },
+    {
+      id:3, cls:'12', subject:'Chemistry', title:'Electrochemistry – Board Practice', type:'Board Practice Test', active:true,
+      questions: [
+        { q:'Galvanic cell mein kaunsa energy conversion hota hai?', opts:['Electrical → Chemical','Chemical → Electrical','Heat → Electrical','Mechanical → Chemical'], ans:1 },
+        { q:'SHE ka standard electrode potential kya hai?', opts:['+1.0 V','-1.0 V','0.00 V','+0.34 V'], ans:2 },
+        { q:'Faraday constant ka value approximately kya hai?', opts:['96500 C/mol','9650 C/mol','965 C/mol','1000 C/mol'], ans:0 },
+        { q:'Daniel cell mein cathode kya hai?', opts:['Zinc','Copper','Iron','Silver'], ans:1 },
+        { q:'Nernst equation ka use kab hota hai?', opts:['Temperature badalne par','Concentration badalne par concentration effect calculate karne','Pressure check karne','Resistance nikalne'], ans:1 },
+      ]
+    }
+  ],
+  prices: { '10': 0, '11': 0, '12': 0 },
+  priceNotes: {
+    '10': 'Currently free – offer by KP JEE CLASSES',
+    '11': 'Currently free – offer by KP JEE CLASSES',
+    '12': 'Currently free – offer by KP JEE CLASSES'
+  }
+};
+
+const chapters = {
+  '10': [
+    { sub:'Mathematics', chapters:['Real Numbers','Polynomials','Linear Equations in Two Variables','Quadratic Equations','Arithmetic Progressions','Triangles','Coordinate Geometry','Introduction to Trigonometry','Some Applications of Trigonometry','Circles','Constructions','Areas Related to Circles','Surface Areas and Volumes','Statistics','Probability'] },
+    { sub:'Science', chapters:['Chemical Reactions and Equations','Acids, Bases and Salts','Metals and Non-metals','Carbon and its Compounds','Periodic Classification','Life Processes','Control and Coordination','How do Organisms Reproduce','Heredity and Evolution','Light – Reflection and Refraction','Human Eye','Electricity','Magnetic Effects','Sources of Energy','Our Environment'] },
+    { sub:'Social Science', chapters:['The Rise of Nationalism in Europe','Nationalism in India','The Making of a Global World','The Age of Industrialization','Print Culture','Power Sharing','Federalism','Gender, Religion and Caste','Political Parties','Outcomes of Democracy','Development','Sectors of the Economy','Money and Credit','Globalisation and the Indian Economy','Consumer Rights'] },
+    { sub:'English', chapters:['A Letter to God','Nelson Mandela','Two Stories about Flying','From the Diary of Anne Frank','The Hundred Dresses (Part 1 & 2)','Glimpses of India','Mijbil the Otter','Madam Rides the Bus','The Sermon at Benares','The Proposal'] },
+    { sub:'Hindi', chapters:['सूरदास – पद','तुलसीदास – राम-लक्ष्मण-परशुराम संवाद','देव – सवैया और कवित्त','जयशंकर प्रसाद','सूर्यकांत त्रिपाठी निराला','नागार्जुन','गिरिजा कुमार माथुर','ऋतुराज','मंगलेश डबराल'] },
+  ],
+  '11': [
+    { sub:'Physics', chapters:['Physical World & Measurement','Kinematics','Laws of Motion','Work, Energy and Power','Motion of System of Particles','Gravitation','Properties of Bulk Matter','Thermodynamics','Kinetic Theory','Oscillations','Waves'] },
+    { sub:'Chemistry', chapters:['Some Basic Concepts of Chemistry','Structure of Atom','Classification of Elements','Chemical Bonding','States of Matter','Thermodynamics','Equilibrium','Redox Reactions','Hydrogen','s-Block Elements','p-Block Elements','Organic Chemistry – Basic Principles','Hydrocarbons','Environmental Chemistry'] },
+    { sub:'Mathematics', chapters:['Sets','Relations and Functions','Trigonometric Functions','Principle of Mathematical Induction','Complex Numbers','Linear Inequalities','Permutations and Combinations','Binomial Theorem','Sequences and Series','Straight Lines','Conic Sections','Introduction to 3D Geometry','Limits and Derivatives','Mathematical Reasoning','Statistics','Probability'] },
+    { sub:'Biology', chapters:['The Living World','Biological Classification','Plant Kingdom','Animal Kingdom','Morphology of Plants','Anatomy of Plants','Structural Organisation in Animals','Cell – Unit of Life','Biomolecules','Cell Cycle','Transport in Plants','Mineral Nutrition','Photosynthesis','Respiration','Plant Growth','Digestion','Breathing','Body Fluids','Circulation','Excretion','Locomotion','Neural Control','Chemical Coordination'] },
+  ],
+  '12': [
+    { sub:'Physics', chapters:['Electric Charges and Fields','Electrostatic Potential','Current Electricity','Moving Charges and Magnetism','Magnetism and Matter','Electromagnetic Induction','Alternating Current','Electromagnetic Waves','Ray Optics','Wave Optics','Dual Nature','Atoms','Nuclei','Semiconductor Electronics','Communication Systems'] },
+    { sub:'Chemistry', chapters:['The Solid State','Solutions','Electrochemistry','Chemical Kinetics','Surface Chemistry','General Principles of Isolation','p-Block Elements','d and f Block Elements','Coordination Compounds','Haloalkanes and Haloarenes','Alcohols, Phenols and Ethers','Aldehydes, Ketones and Carboxylic Acids','Amines','Biomolecules','Polymers','Chemistry in Everyday Life'] },
+    { sub:'Mathematics', chapters:['Relations and Functions','Inverse Trigonometric Functions','Matrices','Determinants','Continuity and Differentiability','Application of Derivatives','Integrals','Application of Integrals','Differential Equations','Vector Algebra','Three Dimensional Geometry','Linear Programming','Probability'] },
+    { sub:'Biology', chapters:['Reproduction in Organisms','Sexual Reproduction in Flowering Plants','Human Reproduction','Reproductive Health','Principles of Inheritance','Molecular Basis of Inheritance','Evolution','Human Health and Disease','Strategies for Enhancement in Food Production','Microbes in Human Welfare','Biotechnology – Principles','Biotechnology – Applications','Organisms and Populations','Ecosystem','Biodiversity','Environmental Issues'] },
+  ]
+};
+
+// ===== NAVIGATION =====
+function showPage(page) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page-' + page).classList.add('active');
+  document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
+  const nb = document.getElementById('nav-' + page);
+  if (nb) nb.classList.add('active');
+  window.scrollTo(0, 0);
+  if (page === 'notes') renderNotes();
+  if (page === 'tests') renderTests();
+  if (page === 'admin' && appData.adminLoggedIn) refreshAdminNotes();
+}
+
+function toggleMobileNav() {
+  document.getElementById('mobileNav').classList.toggle('open');
+}
+
+function openWhatsApp() {
+  window.open('https://wa.me/' + appData.whatsappNumber, '_blank');
+}
+
+// ===== COURSES =====
+function openCourseDetail(cls) {
+  showPage('courses');
+  document.getElementById('courses-list').classList.add('hidden');
+  const detail = document.getElementById('course-detail');
+  detail.classList.remove('hidden');
+  const names = { '10':'Class 10 – All Chapter Practice Papers', '11':'Class 11 – All Chapter Practice Papers', '12':'Class 12 + JEE – All Chapter Practice Papers' };
+  const subs = { '10':'Maths, Science, Hindi, English, Social Science', '11':'Physics, Chemistry, Maths, Biology', '12':'Physics, Chemistry, Maths, Biology + JEE prep' };
+  document.getElementById('detail-heading').textContent = names[cls];
+  document.getElementById('detail-sub').textContent = subs[cls];
+  const list = document.getElementById('chapter-list');
+  list.innerHTML = '';
+  (chapters[cls] || []).forEach(subObj => {
+    const subHead = document.createElement('div');
+    subHead.style.cssText = 'font-weight:700;font-size:16px;margin:20px 0 8px;color:var(--blue);display:flex;align-items:center;gap:8px';
+    subHead.innerHTML = '📚 ' + subObj.sub;
+    list.appendChild(subHead);
+    subObj.chapters.forEach((ch, i) => {
+      const row = document.createElement('div');
+      row.className = 'chapter-row';
+      row.innerHTML = `<div class="ch-info"><h4>${ch}</h4><p>${subObj.sub} · Chapter ${i+1}</p></div>
+        <span class="ch-tag">Practice Set</span>
+        <button class="btn-sm" onclick="alert('📄 ${ch} ka practice paper jald hi upload hoga. WhatsApp karo Samir Khan sir ko!')">Download PDF</button>`;
+      list.appendChild(row);
+    });
+  });
+}
+
+function closeCourseDetail() {
+  document.getElementById('courses-list').classList.remove('hidden');
+  document.getElementById('course-detail').classList.add('hidden');
+}
+
+function filterCourses(val) {
+  // placeholder search
+}
+
+// ===== TESTS =====
+let currentQuiz = null;
+let currentQ = 0;
+let userAnswers = [];
+
+function renderTests() {
+  const grid = document.getElementById('tests-grid');
+  grid.innerHTML = '';
+  const active = appData.tests.filter(t => t.active);
+  if (active.length === 0) { grid.innerHTML = '<p style="color:var(--text2);font-size:14px">Abhi koi test available nahi hai. Jald hi add hoga!</p>'; return; }
+  active.forEach(t => {
+    const d = document.createElement('div');
+    d.className = 'test-card';
+    d.setAttribute('data-class', t.cls);
+    d.innerHTML = `<h4>${t.title}</h4>
+      <p>${t.subject} · Class ${t.cls}</p>
+      <div class="test-meta">
+        <span>📝 ${t.questions.length} Questions</span>
+        <span>⏱ ${t.questions.length * 2} Min (approx)</span>
+        <span class="badge-class bc-${t.cls}">Class ${t.cls}</span>
+      </div>
+      <button class="btn-sm" style="margin-top:12px;width:100%" onclick="startQuiz(${t.id})">Start Test →</button>`;
+    grid.appendChild(d);
+  });
+}
+
+function filterTests(cls, btn) {
+  document.querySelectorAll('.class-tab').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('#tests-grid .test-card').forEach(c => {
+    c.style.display = (cls === 'all' || c.getAttribute('data-class') === cls) ? '' : 'none';
+  });
+}
+
+function filterTestsSearch(val) {
+  const v = val.toLowerCase();
+  document.querySelectorAll('#tests-grid .test-card').forEach(c => {
+    c.style.display = c.textContent.toLowerCase().includes(v) ? '' : 'none';
+  });
+}
+
+function startQuiz(id) {
+  currentQuiz = appData.tests.find(t => t.id === id);
+  if (!currentQuiz) return;
+  currentQ = 0;
+  userAnswers = new Array(currentQuiz.questions.length).fill(-1);
+  document.getElementById('test-list-view').classList.add('hidden');
+  document.getElementById('quiz-view').classList.remove('hidden');
+  document.getElementById('result-view').classList.add('hidden');
+  document.getElementById('review-view').classList.add('hidden');
+  document.getElementById('quiz-title').textContent = currentQuiz.title;
+  renderQuestion();
+}
+
+function renderQuestion() {
+  const q = currentQuiz.questions[currentQ];
+  const total = currentQuiz.questions.length;
+  document.getElementById('quiz-progress').textContent = `Question ${currentQ+1} of ${total}`;
+  document.getElementById('quiz-bar').style.width = ((currentQ+1)/total*100) + '%';
+  document.getElementById('btn-prev').style.display = currentQ > 0 ? '' : 'none';
+  document.getElementById('btn-next').style.display = currentQ < total-1 ? '' : 'none';
+  document.getElementById('btn-submit').style.display = currentQ === total-1 ? '' : 'none';
+  const area = document.getElementById('quiz-questions-area');
+  area.innerHTML = `<div class="q-card">
+    <div class="q-num">Question ${currentQ+1}</div>
+    <div class="q-text">${q.q}</div>
+    <div class="options">
+      ${q.opts.map((o, i) => `<button class="option-btn ${userAnswers[currentQ]===i?'selected':''}" onclick="selectAnswer(${i})">
+        <span class="option-letter">${['A','B','C','D'][i]}</span>${o}
+      </button>`).join('')}
+    </div>
+  </div>`;
+}
+
+function selectAnswer(i) {
+  userAnswers[currentQ] = i;
+  renderQuestion();
+}
+
+function quizNext() {
+  if (currentQ < currentQuiz.questions.length-1) { currentQ++; renderQuestion(); }
+}
+
+function quizPrev() {
+  if (currentQ > 0) { currentQ--; renderQuestion(); }
+}
+
+function submitQuiz() {
+  const total = currentQuiz.questions.length;
+  let correct = 0;
+  currentQuiz.questions.forEach((q, i) => { if (userAnswers[i] === q.ans) correct++; });
+  const wrong = total - correct - userAnswers.filter(a => a === -1).length;
+  const pct = Math.round((correct/total)*100);
+  document.getElementById('quiz-view').classList.add('hidden');
+  document.getElementById('result-view').classList.remove('hidden');
+  document.getElementById('r-pct').textContent = pct + '%';
+  document.getElementById('r-total').textContent = total;
+  document.getElementById('r-correct').textContent = correct;
+  document.getElementById('r-wrong').textContent = wrong + (userAnswers.filter(a => a === -1).length > 0 ? '+' + userAnswers.filter(a=>a===-1).length + ' unattempted' : '');
+  const msg = pct >= 80 ? '🏆 Excellent! Bahut accha kiya!' : pct >= 60 ? '👍 Good! Thodi aur practice karo.' : '📚 Keep practicing – improvement aati hai practice se!';
+  document.getElementById('r-title').textContent = msg;
+  document.getElementById('r-sub').textContent = `${currentQuiz.title} · Class ${currentQuiz.cls}`;
+}
+
+function closeQuiz() {
+  document.getElementById('test-list-view').classList.remove('hidden');
+  document.getElementById('quiz-view').classList.add('hidden');
+  document.getElementById('result-view').classList.add('hidden');
+  document.getElementById('review-view').classList.add('hidden');
+  currentQuiz = null;
+}
+
+function showReview() {
+  document.getElementById('result-view').classList.add('hidden');
+  document.getElementById('review-view').classList.remove('hidden');
+  const rc = document.getElementById('review-content');
+  rc.innerHTML = currentQuiz.questions.map((q, i) => {
+    const ua = userAnswers[i];
+    const correct = ua === q.ans;
+    return `<div class="q-card" style="margin-bottom:12px">
+      <div class="q-num">Q${i+1} ${correct ? '✅ Correct' : ua === -1 ? '⏭ Skipped' : '❌ Wrong'}</div>
+      <div class="q-text">${q.q}</div>
+      <div class="options">
+        ${q.opts.map((o, j) => `<div class="option-btn ${j===q.ans?'correct':j===ua&&!correct?'wrong':''}" style="cursor:default">
+          <span class="option-letter">${['A','B','C','D'][j]}</span>${o}
+          ${j===q.ans ? ' ✅' : ''} ${j===ua&&!correct ? ' ❌' : ''}
+        </div>`).join('')}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function closeReview() {
+  document.getElementById('result-view').classList.remove('hidden');
+  document.getElementById('review-view').classList.add('hidden');
+}
+
+// ===== NOTES =====
+function renderNotes(filter='all', search='') {
+  const grid = document.getElementById('notes-grid');
+  grid.innerHTML = '';
+  const filtered = appData.notes.filter(n => {
+    const matchCls = filter === 'all' || n.cls === filter;
+    const matchSearch = !search || n.title.toLowerCase().includes(search) || n.chapter.toLowerCase().includes(search) || n.subject.toLowerCase().includes(search);
+    return matchCls && matchSearch;
+  });
+  if (filtered.length === 0) { grid.innerHTML = '<p style="color:var(--text2);font-size:14px;grid-column:1/-1">Koi notes nahi mili. Admin se contact karo.</p>'; return; }
+  const clsColors = { '10':'#eff6ff','11':'#fff7ed','12':'#f0fdf4' };
+  const clsTextColors = { '10':'#1d4ed8','11':'#c2410c','12':'#15803d' };
+  filtered.forEach(n => {
+    const d = document.createElement('div');
+    d.className = 'note-card';
+    d.setAttribute('data-class', n.cls);
+    d.innerHTML = `<div class="note-thumb" style="background:${clsColors[n.cls]}">${n.thumb}</div>
+      <div class="note-body">
+        <span class="note-class-tag" style="background:${clsColors[n.cls]};color:${clsTextColors[n.cls]}">Class ${n.cls} · ${n.subject}</span>
+        <h4>${n.title}</h4>
+        <p>${n.desc}</p>
+      </div>
+      <div class="note-footer">
+        <span>📅 ${n.date}</span>
+        <button class="btn-sm" onclick="openNote(${n.id})">Read →</button>
+      </div>`;
+    grid.appendChild(d);
+  });
+}
+
+function filterNotes(cls, btn) {
+  document.querySelectorAll('#page-notes .class-tab').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const search = document.querySelector('#page-notes .search-wrap input')?.value.toLowerCase() || '';
+  renderNotes(cls, search);
+}
+
+function filterNotesSearch(val) {
+  const activeTab = document.querySelector('#page-notes .class-tab.active');
+  const cls = activeTab ? activeTab.textContent.includes('10') ? '10' : activeTab.textContent.includes('11') ? '11' : activeTab.textContent.includes('12') ? '12' : 'all' : 'all';
+  renderNotes(cls, val.toLowerCase());
+}
+
+function openNote(id) {
+  const n = appData.notes.find(x => x.id === id);
+  if (!n) return;
+  const clsColors = { '10':'#eff6ff','11':'#fff7ed','12':'#f0fdf4' };
+  const clsTextColors = { '10':'#1d4ed8','11':'#c2410c','12':'#15803d' };
+  document.getElementById('notes-list-view').classList.add('hidden');
+  document.getElementById('note-viewer-view').classList.remove('hidden');
+  document.getElementById('note-viewer-class').textContent = `Class ${n.cls} · ${n.subject} · ${n.chapter}`;
+  document.getElementById('note-viewer-class').style.cssText = `background:${clsColors[n.cls]};color:${clsTextColors[n.cls]};padding:4px 12px;border-radius:20px;font-size:12px;font-weight:700;display:inline-block;margin-bottom:8px`;
+  document.getElementById('note-viewer-title').textContent = n.title;
+  document.getElementById('note-viewer-meta').textContent = `📅 ${n.date} · by Samir Khan Sir, KP JEE CLASSES, Patna`;
+  document.getElementById('note-viewer-content').textContent = n.content;
+}
+
+function closeNote() {
+  document.getElementById('notes-list-view').classList.remove('hidden');
+  document.getElementById('note-viewer-view').classList.add('hidden');
+}
+
+// ===== ADMIN =====
+function checkAdminLogin() {
+  const pass = document.getElementById('admin-pass-input').value;
+  if (pass === appData.adminPassword) {
+    appData.adminLoggedIn = true;
+    document.getElementById('admin-login-screen').classList.add('hidden');
+    document.getElementById('admin-dashboard').classList.remove('hidden');
+    refreshAdminNotes();
+    refreshAdminTests();
+  } else {
+    document.getElementById('admin-login-err').style.display = 'block';
+    setTimeout(() => { document.getElementById('admin-login-err').style.display = 'none'; }, 3000);
+  }
+}
+
+function adminLogout() {
+  appData.adminLoggedIn = false;
+  document.getElementById('admin-login-screen').classList.remove('hidden');
+  document.getElementById('admin-dashboard').classList.add('hidden');
+  document.getElementById('admin-pass-input').value = '';
+}
+
+function showAdminTab(tab) {
+  document.querySelectorAll('.admin-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.admin-section').forEach(s => s.classList.remove('active'));
+  event.target.classList.add('active');
+  document.getElementById('admin-' + tab).classList.add('active');
+}
+
+function showAlert(id) {
+  const el = document.getElementById(id);
+  el.classList.add('show');
+  setTimeout(() => el.classList.remove('show'), 3000);
+}
+
+// Notes admin
+function addNote() {
+  const title = document.getElementById('n-title').value.trim();
+  if (!title) { alert('Note title daalna zaroori hai!'); return; }
+  const note = {
+    id: Date.now(),
+    cls: document.getElementById('n-class').value,
+    subject: document.getElementById('n-subject').value,
+    chapter: document.getElementById('n-chapter').value || 'General',
+    title,
+    desc: document.getElementById('n-desc').value || '',
+    thumb: document.getElementById('n-thumb').value || '📄',
+    content: document.getElementById('n-content').value || 'Note content yahan aayega.',
+    date: 'Today'
+  };
+  appData.notes.unshift(note);
+  document.getElementById('n-title').value = '';
+  document.getElementById('n-desc').value = '';
+  document.getElementById('n-chapter').value = '';
+  document.getElementById('n-content').value = '';
+  document.getElementById('n-thumb').value = '';
+  refreshAdminNotes();
+  showAlert('notes-alert');
+}
+
+function refreshAdminNotes() {
+  document.getElementById('notes-count').textContent = appData.notes.length;
+  const tbody = document.getElementById('notes-tbody');
+  tbody.innerHTML = appData.notes.map(n => `<tr>
+    <td><span class="badge-class bc-${n.cls}">Class ${n.cls}</span></td>
+    <td>${n.subject}</td>
+    <td>${n.chapter}</td>
+    <td>${n.title}</td>
+    <td>${n.date}</td>
+    <td>
+      <button class="btn-edit" onclick="editNotePrompt(${n.id})">✏️ Edit</button>
+      <button class="btn-del" onclick="deleteNote(${n.id})">🗑 Delete</button>
+    </td>
+  </tr>`).join('');
+}
+
+function editNotePrompt(id) {
+  const n = appData.notes.find(x => x.id === id);
+  if (!n) return;
+  const newTitle = prompt('New title (leave blank to keep):', n.title);
+  if (newTitle !== null && newTitle.trim()) n.title = newTitle.trim();
+  const newDesc = prompt('New description:', n.desc);
+  if (newDesc !== null) n.desc = newDesc;
+  refreshAdminNotes();
+  showAlert('notes-alert');
+}
+
+function deleteNote(id) {
+  if (!confirm('Are you sure you want to delete this note?')) return;
+  appData.notes = appData.notes.filter(n => n.id !== id);
+  refreshAdminNotes();
+}
+
+// Tests admin
+function createTest() {
+  const title = document.getElementById('t-title').value.trim();
+  if (!title) { alert('Test title daalna zaroori hai!'); return; }
+  const test = {
+    id: Date.now(),
+    cls: document.getElementById('t-class').value,
+    subject: document.getElementById('t-subject').value,
+    title,
+    type: document.getElementById('t-type').value,
+    active: true,
+    questions: []
+  };
+  appData.tests.unshift(test);
+  document.getElementById('t-title').value = '';
+  refreshAdminTests();
+  showAlert('tests-alert');
+}
+
+function refreshAdminTests() {
+  document.getElementById('tests-count').textContent = appData.tests.length;
+  const tbody = document.getElementById('tests-tbody');
+  tbody.innerHTML = appData.tests.map(t => `<tr>
+    <td><span class="badge-class bc-${t.cls}">Class ${t.cls}</span></td>
+    <td>${t.subject}</td>
+    <td>${t.title}</td>
+    <td><span class="tag">${t.type}</span></td>
+    <td><span class="q-count-badge">${t.questions.length} Q's</span></td>
+    <td><button class="toggle-active ${t.active?'on':''}" onclick="toggleTest(${t.id})"></button></td>
+    <td>
+      <button class="btn-edit" onclick="openAddQuestion(${t.id})">➕ Add Q</button>
+      <button class="btn-del" onclick="deleteTest(${t.id})">🗑</button>
+    </td>
+  </tr>`).join('');
+}
+
+function toggleTest(id) {
+  const t = appData.tests.find(x => x.id === id);
+  if (t) t.active = !t.active;
+  refreshAdminTests();
+}
+
+function deleteTest(id) {
+  if (!confirm('Delete this test?')) return;
+  appData.tests = appData.tests.filter(t => t.id !== id);
+  refreshAdminTests();
+}
+
+let addQTestId = null;
+function openAddQuestion(testId) {
+  addQTestId = testId;
+  const t = appData.tests.find(x => x.id === testId);
+  document.getElementById('aq-test-name').textContent = t.title;
+  document.getElementById('add-question-area').style.display = 'block';
+  renderQList(testId);
+  document.getElementById('add-question-area').scrollIntoView({ behavior: 'smooth' });
+}
+
+function renderQList(testId) {
+  const t = appData.tests.find(x => x.id === testId);
+  if (!t) return;
+  const area = document.getElementById('aq-questions-list');
+  if (t.questions.length === 0) { area.innerHTML = '<p style="font-size:13px;color:var(--text2)">No questions added yet.</p>'; return; }
+  area.innerHTML = '<div style="font-weight:700;margin-bottom:8px;font-size:14px">Current Questions (' + t.questions.length + '):</div>' +
+    t.questions.map((q, i) => `<div class="q-list-item">
+      <div class="q-list-num">${i+1}</div>
+      <div><div class="q-list-text">${q.q}</div>
+      <div class="q-list-ans">✅ Correct: ${['A','B','C','D'][q.ans]}. ${q.opts[q.ans]}</div></div>
+      <button class="btn-del" style="margin-left:auto" onclick="deleteQuestion(${testId},${i})">🗑</button>
+    </div>`).join('');
+}
+
+function addQuestion() {
+  if (!addQTestId) return;
+  const q = document.getElementById('aq-question').value.trim();
+  const a = document.getElementById('aq-a').value.trim();
+  const b = document.getElementById('aq-b').value.trim();
+  const c = document.getElementById('aq-c').value.trim();
+  const d = document.getElementById('aq-d').value.trim();
+  if (!q || !a || !b || !c || !d) { alert('Question aur saare 4 options daalna zaroori hai!'); return; }
+  const t = appData.tests.find(x => x.id === addQTestId);
+  t.questions.push({ q, opts:[a,b,c,d], ans: parseInt(document.getElementById('aq-correct').value) });
+  document.getElementById('aq-question').value = '';
+  document.getElementById('aq-a').value = '';
+  document.getElementById('aq-b').value = '';
+  document.getElementById('aq-c').value = '';
+  document.getElementById('aq-d').value = '';
+  renderQList(addQTestId);
+  refreshAdminTests();
+  showAlert('tests-alert');
+}
+
+function deleteQuestion(testId, qIdx) {
+  const t = appData.tests.find(x => x.id === testId);
+  t.questions.splice(qIdx, 1);
+  renderQList(testId);
+  refreshAdminTests();
+}
+
+// Pricing admin
+function savePricing() {
+  ['10','11','12'].forEach(cls => {
+    const price = document.getElementById('p-' + cls).value;
+    const note = document.getElementById('pn-' + cls).value;
+    appData.prices[cls] = parseFloat(price) || 0;
+    appData.priceNotes[cls] = note;
+    document.getElementById('price-' + cls).textContent = '₹' + (parseFloat(price) || 0);
+    document.getElementById('price-note-' + cls).textContent = note;
+  });
+  showAlert('pricing-alert');
+}
+
+function saveAdCode() {
+  showAlert('ads-alert');
+}
+
+function saveContactInfo() {
+  const wa = document.getElementById('ci-wa').value.trim();
+  if (wa) appData.whatsappNumber = wa;
+  const newpass = document.getElementById('ci-newpass').value.trim();
+  if (newpass && newpass.length >= 4) {
+    appData.adminPassword = newpass;
+    document.getElementById('ci-newpass').value = '';
+  }
+  showAlert('contact-alert');
+}
+
+// ===== INIT =====
+renderNotes();
+renderTests();
+</script>
+</body>
+</html>
